@@ -1,0 +1,14 @@
+{
+    "config": {
+        "usb": {
+            "pid": "0x0914"
+        },
+        "features": {
+            "bootmagic": true,
+            "mousekey": true,
+            "extrakey": true,
+            "console": false,
+            "encoder": false
+        }
+    }
+}
